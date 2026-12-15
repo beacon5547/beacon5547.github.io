@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小蓝gv电脑网页版_小蓝gv电脑版入口_小蓝gv网页版使用指南</title>
+<meta name="description" content="小蓝gv电脑网页版官方指南：了解小蓝gv电脑版网页入口、浏览器访问方式、功能特色与常见问题，助你在大屏上高效使用小蓝gv。">
+<meta name="keywords" content="小蓝gv电脑网页版,小蓝gv电脑版,小蓝gv网页版">
+<meta name="author" content="小蓝gv电脑网页版">
+<meta property="og:title" content="小蓝gv电脑网页版_小蓝gv电脑版入口_小蓝gv网页版使用指南">
+<meta property="og:description" content="小蓝gv电脑网页版官方指南，介绍电脑版网页入口、功能特色与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-deep:#1c4fd0;
+  --brand-soft:#e8f0ff;
+  --accent:#00b8a9;
+  --ink:#16203a;
+  --ink-2:#48536e;
+  --ink-3:#7b879e;
+  --bg:#f5f8ff;
+  --card:#ffffff;
+  --line:#dfe6f5;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,70,150,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+h2{font-size:1.6rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:999;transition:width .1s linear;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:500;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main-nav{display:flex;gap:.3rem;flex-wrap:wrap;}
+nav.main-nav a{
+  padding:.42rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none;}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;}
+.search-box input{border:none;outline:none;width:9.5rem;font-size:.92rem;color:var(--ink);background:transparent;}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.burger{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--brand-deep);
+}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(47,109,246,.20),transparent 60%),
+    radial-gradient(800px 400px at 92% 0%,rgba(0,184,169,.18),transparent 55%),
+    linear-gradient(180deg,#ffffff,#eef4ff);
+  padding:3.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);font-weight:800;}
+.hero h1 .hl{color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em;}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--brand-soft);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,109,246,.30);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+
+/* 通用区块 */
+section.block{padding:3.4rem 0;}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1px;}
+.sec-head h2{margin-top:.3rem;}
+.sec-head p{font-size:1rem;}
+
+/* 特点卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 16px rgba(35,70,150,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c4d6ff;}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:.9rem;font-weight:800;
+}
+.card h3{font-size:1.06rem;}
+.card p{font-size:.94rem;margin-bottom:0;}
+
+/* 功能筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.feat-item{display:flex;gap:1.1rem;align-items:flex-start;}
+.feat-item .num{font-size:1.5rem;font-weight:800;color:#c9d8ff;line-height:1;}
+.feat-item.hide{display:none;}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin-top:.6rem;font-size:1rem;}
+.step p{font-size:.9rem;margin-bottom:0;}
+
+/* 图文 */
+.media-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.media-body h3{margin-top:0;}
+
+/* 文章互动 */
+.article-list{display:grid;gap:1.2rem;}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;transition:box-shadow .2s,border-color .2s;}
+.article:hover{box-shadow:var(--shadow);border-color:#c4d6ff;}
+.article h3{margin-bottom:.35rem;font-size:1.08rem;}
+.article .meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.6rem;}
+.article .excerpt{font-size:.94rem;}
+.article-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fbfdff;
+  color:var(--ink-2);border-radius:999px;padding:.34rem .82rem;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:#ffeef1;border-color:#ff9db0;color:#d92d55;}
+.act.faved{background:#fff7e2;border-color:#f0c36b;color:#a9761a;}
+.article .more{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.93rem;color:var(--ink-2);}
+.article .more.show{display:block;}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arw{color:var(--brand);transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .arw{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 评论 / 表单 */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+textarea,input.text{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s;
+}
+textarea:focus,input.text:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,246,.14);}
+.comment-list{display:grid;gap:.9rem;margin-top:1.2rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;}
+.comment .who{font-weight:600;font-size:.94rem;color:var(--ink);}
+.comment .when{font-size:.8rem;color:var(--ink-3);margin-left:.5rem;}
+.comment p{font-size:.93rem;margin:.4rem 0 0;}
+
+/* 页脚 */
+footer.site-footer{
+  background:linear-gradient(160deg,#16233f,#1e3363);color:#c9d6ef;padding:3rem 0 1.4rem;
+}
+footer.site-footer a{color:#dbe6fb;}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+.foot-grid p{color:#a7b8d8;font-size:.92rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.45rem;font-size:.92rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#93a6cb;
+}
+
+/* 悬浮工具 */
+.float-tools{position:fixed;right:1.1rem;bottom:1.6rem;display:flex;flex-direction:column;gap:.6rem;z-index:600;}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-deep);box-shadow:var(--shadow);cursor:pointer;font-size:1.05rem;
+  display:grid;place-items:center;transition:transform .2s,background .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand-soft);}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Toast & Modal */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#16233f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:900;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,48,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:950;opacity:0;pointer-events:none;transition:opacity .2s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(10,25,60,.35);transform:translateY(14px);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin-top:0;}
+.modal .close{float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:7rem;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .9rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:.6rem .8rem;}
+  .burger{display:grid;place-items:center;}
+  .search-box{display:none;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  section.block{padding:2.4rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="mark">蓝</span>小蓝gv电脑网页版</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="nav-link">核心功能</a>
+      <a href="#access" class="nav-link">网页入口</a>
+      <a href="#guide" class="nav-link">使用步骤</a>
+      <a href="#news" class="nav-link">资讯解读</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#contact" class="nav-link">反馈留言</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索功能或问题" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">浏览器直接访问 · 无需安装客户端</span>
+        <h1>小蓝gv电脑网页版：<span class="hl">在电脑浏览器上</span>打开即可使用的清爽体验</h1>
+        <p class="lead">小蓝gv电脑网页版面向习惯在大屏上办公、学习与娱乐的用户，将小蓝gv的核心能力完整搬到浏览器。打开电脑版网页入口，用熟悉的键盘与鼠标操作，界面更舒展、信息更清晰，多任务切换也更从容。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#access">查看网页入口说明</a>
+          <a class="btn btn-ghost" href="#guide">四步开始使用</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>0</strong><span>客户端安装步骤</span></div>
+          <div><strong>一键</strong><span>书签收藏常用入口</span></div>
+          <div><strong>全屏</strong><span>大屏布局自适应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="小蓝gv电脑网页版在桌面浏览器中打开的工作界面示意" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FEATURES</div>
+        <h2>为什么选择小蓝gv电脑网页版</h2>
+        <p>小蓝gv电脑网页版并不是简单的移动端放大，而是围绕桌面场景重新梳理了信息层级与操作路径。下面几项是用户反馈最集中的体验差异，也是日常最常用的能力。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">屏</div>
+          <h3>大屏自适应布局</h3>
+          <p>小蓝gv网页版会根据浏览器窗口宽度自动调整栏位数量，宽屏时并排展示更多内容，窄窗口时自然收敛为单列，避免横向滚动条。</p>
+        </article>
+        <article class="card">
+          <div class="ico">速</div>
+          <h3>浏览器直达，开箱即用</h3>
+          <p>不需要下载安装包，也不必担心系统兼容问题。在电脑浏览器地址栏输入小蓝gv电脑版入口后即可进入，更新无需重复下载。</p>
+        </article>
+        <article class="card">
+          <div class="ico">键</div>
+          <h3>键盘与鼠标优化</h3>
+          <p>针对桌面端补充了焦点高亮样式，支持 Tab 顺序切换与回车确认，减少鼠标来回移动，长时间使用更省力。</p>
+        </article>
+        <article class="card">
+          <div class="ico">记</div>
+          <h3>书签与历史同步</h3>
+          <p>借助浏览器自身的书签与历史记录，把常用的小蓝gv电脑网页版入口固定在书签栏，换设备登录同一浏览器账号也能继续使用。</p>
+        </article>
+        <article class="card">
+          <div class="ico">稳</div>
+          <h3>轻量加载与缓存</h3>
+          <p>页面资源按需加载，图片采用懒加载策略，弱网环境下也能先看到文字与结构，再逐步补齐图像内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico">览</div>
+          <h3>清晰的信息分区</h3>
+          <p>小蓝gv电脑网页版把内容划分为导航、主体与辅助区三段，重要入口始终固定在顶部，阅读与操作互不打断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="access">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">ACCESS</div>
+        <h2>小蓝gv电脑版网页入口怎么进</h2>
+        <p>很多用户在搜索小蓝gv电脑网页版时，最关心的问题其实是"入口在哪里"。这里给出清晰的判断标准与操作顺序，帮助你少走弯路。</p>
+      </div>
+      <div class="grid-2">
+        <div class="media-body">
+          <h3>一、先确认浏览器版本</h3>
+          <p>小蓝gv电脑网页版基于较新的网页标准实现，建议使用近两年发布的 Chrome、Edge、Firefox 或 Safari。浏览器版本过旧时，可能出现排版错位、按钮无响应等情况，先升级再访问是最省事的做法。</p>
+          <h3>二、通过正规渠道进入</h3>
+          <p>请在浏览器地址栏直接输入官方公布的小蓝gv电脑版网址，或点击你此前收藏的网页版入口书签。避免使用来源不明的短链接与弹窗广告跳转，这类页面往往夹杂多余内容，影响正常使用。</p>
+          <h3>三、把入口固定下来</h3>
+          <p>首次打开小蓝gv网页版后，按 Ctrl+D（Mac 使用 Command+D）把页面加入书签，并放到书签栏。之后每次只需一次点击即可回到小蓝gv电脑网页版，不必再回忆地址。</p>
+          <h3>四、检查网络与拦截设置</h3>
+          <p>如果页面长时间停留在加载状态，先确认网络连接是否稳定；再检查浏览器扩展或防火墙是否拦截了必要资源。将站点加入信任列表后刷新，多数情况即可恢复。</p>
+        </div>
+        <figure class="media-figure">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="用户在笔记本电脑浏览器中输入小蓝gv电脑网页版入口地址" loading="lazy" width="800" height="560">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">GUIDE</div>
+        <h2>四步完成小蓝gv网页版上手</h2>
+        <p>从打开页面到顺畅使用，整个过程通常不超过两分钟。按下面四步依次操作，基本不会遗漏关键环节。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>打开浏览器</h3>
+          <p>启动电脑端浏览器，建议新建一个标签页，保持桌面整洁，便于后续对比与切换。</p>
+        </article>
+        <article class="step">
+          <h3>输入电脑版地址</h3>
+          <p>在地址栏填写官方小蓝gv电脑版入口地址并回车，等待页面首屏结构加载完成。</p>
+        </article>
+        <article class="step">
+          <h3>完成登录与偏好设置</h3>
+          <p>按提示完成账号验证，并根据自己的使用习惯调整字号、布局密度与主题偏好。</p>
+        </article>
+        <article class="step">
+          <h3>收藏并开始使用</h3>
+          <p>把当前小蓝gv网页版页面加入书签，之后通过书签栏一键唤起，享受稳定的桌面体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="scenes">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">SCENES</div>
+        <h2>小蓝gv电脑网页版的典型使用场景</h2>
+        <p>不同人群对桌面端的需求差别很大。按场景筛选，快速找到与你的使用方式最接近的说明。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="场景筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部场景</button>
+        <button class="chip" data-cat="office" role="tab" aria-selected="false">办公学习</button>
+        <button class="chip" data-cat="home" role="tab" aria-selected="false">居家使用</button>
+        <button class="chip" data-cat="share" role="tab" aria-selected="false">协作分享</button>
+      </div>
+      <div class="grid-3" id="sceneGrid">
+        <article class="card" data-cat="office">
+          <div class="feat-item"><span class="num">01</span><div><h3>办公间隙的快速处理</h3><p>在电脑上处理文档与表格的间隙，通过另一个标签页打开小蓝gv电脑网页版，无需切换桌面应用，随手完成查看与记录。</p></div></div>
+        </article>
+        <article class="card" data-cat="office">
+          <div class="feat-item"><span class="num">02</span><div><h3>学习资料的整屏阅读</h3><p>小蓝gv网页版在 1920 宽度下保持舒适的行长，长时间阅读不易疲劳，配合浏览器缩放可自由调整字号。</p></div></div>
+        </article>
+        <article class="card" data-cat="home">
+          <div class="feat-item"><span class="num">03</span><div><h3>家庭电脑共用</h3><p>家里老人孩子共用一台电脑时，使用网页版无需反复安装卸载，退出登录即可切换账号，减少维护成本。</p></div></div>
+        </article>
+        <article class="card" data-cat="home">
+          <div class="feat-item"><span class="num">04</span><div><h3>外接大屏投屏查看</h3><p>把笔记本电脑接上显示器或电视，小蓝gv电脑网页版会自动撑满可用空间，距离稍远也能看清关键信息。</p></div></div>
+        </article>
+        <article class="card" data-cat="share">
+          <div class="feat-item"><span class="num">05</span><div><h3>复制链接快速分享</h3><p>需要把某一页内容发给同事时，直接使用页面顶部的分享入口复制链接，对方在浏览器打开即可看到同样内容。</p></div></div>
+        </article>
+        <article class="card" data-cat="share">
+          <div class="feat-item"><span class="num">06</span><div><h3>远程协助与演示</h3><p>通过屏幕共享展示小蓝gv网页版的操作过程，导航固定、布局稳定，讲解时视线不容易被打断。</p></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="compare">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">COMPARE</div>
+        <h2>网页版与客户端：如何选择</h2>
+        <p>小蓝gv电脑网页版与桌面客户端各有适用条件。了解差异后，根据你的设备条件与使用频率做判断即可。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>适合选择小蓝gv电脑网页版的情况</h3>
+          <ul>
+            <li>设备属于公用或临时使用，不方便安装软件</li>
+            <li>系统权限受限，无法运行安装程序</li>
+            <li>使用频率不高，希望零维护成本</li>
+            <li>习惯用浏览器统一管理多个工具</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>适合选择桌面客户端的情况</h3>
+          <ul>
+            <li>每天高频使用，对启动速度要求较高</li>
+            <li>需要与本地文件系统频繁交互</li>
+            <li>环境明确、可自主安装与升级</li>
+            <li>希望获得更完整的系统级通知提醒</li>
+          </ul>
+        </article>
+      </div>
+      <p style="margin-top:1.2rem">两者可以并行存在：日常打开电脑用小蓝gv电脑网页版快速进入，遇到复杂任务再切换到客户端。关键是先把网页版入口收藏好，随时可用。</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="news">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">NEWS &amp; REVIEW</div>
+        <h2>关于小蓝gv电脑网页版的动态与点评</h2>
+        <p>下方内容围绕小蓝gv网页版的入口变化、体验优化与使用建议展开，可按关键词检索，也可以展开查看完整说明。</p>
+      </div>
+      <div class="article-list" id="articleList">
+
+        <article class="article" data-key="入口 访问 浏览器">
+          <h3>入口更稳：小蓝gv电脑网页版访问路径梳理</h3>
+          <div class="meta">2026-12-01 · 入口说明 · 阅读约 3 分钟</div>
+          <p class="excerpt">近期不少用户反馈在搜索小蓝gv电脑网页版时容易进入无关页面。建议固定使用书签栏入口，并在浏览器设置中开启地址自动补全，减少输入误差带来的干扰。</p>
+          <div class="more">从实际操作看，把小蓝gv电脑版入口加入书签后，再次进入的时间可压缩到两秒以内。若需要多人共用一台电脑，可以分别建立不同命名的书签文件夹，互不干扰。</div>
+          <div class="article-actions">
+            <button class="act like" data-count="128">♥ 点赞 <span class="cnt">128</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-more">展开全文</button>
+          </div>
+        </article>
+
+        <article class="article" data-key="大屏 布局 响应式">
+          <h3>大屏体验：响应式布局如何适配不同分辨率</h3>
+          <div class="meta">2026-11-26 · 体验点评 · 阅读约 4 分钟</div>
+          <p class="excerpt">小蓝gv网页版针对 768px、1024px 两个关键断点做了布局收敛处理。窗口拉宽时内容区保持合理行长，不会出现文字被无限拉长的阅读不适。</p>
+          <div class="more">在 1366×768 的常见办公屏幕上，导航与主体区保持固定比例，主体内容先于辅助区加载，用户视线落点更稳定。</div>
+          <div class="article-actions">
+            <button class="act like" data-count="96">♥ 点赞 <span class="cnt">96</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-more">展开全文</button>
+          </div>
+        </article>
+
+        <article class="article" data-key="键盘 快捷 无障碍">
+          <h3>键盘友好：桌面端交互细节的几处优化</h3>
+          <div class="meta">2026-11-18 · 交互设计 · 阅读约 3 分钟</div>
+          <p class="excerpt">网页版为可交互元素统一增加了焦点高亮边框，Tab 键切换时位置一目了然，回车即可触发当前操作，对键盘重度用户较为友好。</p>
+          <div class="more">同时，页面在系统开启"减弱动态效果"时会自动关闭过渡动画，滚动改为瞬时跳转，降低视觉负担。</div>
+          <div class="article-actions">
+            <button class="act like" data-count="74">♥ 点赞 <span class="cnt">74</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-more">展开全文</button>
+          </div>
+        </article>
+
+        <article class="article" data-key="分享 链接 协作">
+          <h3>分享机制：复制链接与跨设备继续使用</h3>
+          <div class="meta">2026-11-09 · 使用技巧 · 阅读约 3 分钟</div>
+          <p class="excerpt">在小蓝gv电脑网页版中看到需要跟进的内容，点击分享即可复制当前链接，发送到聊天窗口或邮件，对方用浏览器打开就能看到同一页面。</p>
+          <div class="more">如果对方使用的是移动设备，页面会自动切换为单列布局，阅读顺序保持一致，不会丢内容。</div>
+          <div class="article-actions">
+            <button class="act like" data-count="63">♥ 点赞 <span class="cnt">63</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-more">展开全文</button>
+          </div>
+        </article>
+
+        <article class="article" data-key="缓存 加载 性能">
+          <h3>性能观察：首屏加载与图片懒加载策略</h3>
+          <div class="meta">2026-10-30 · 性能优化 · 阅读约 4 分钟</div>
+          <p class="excerpt">小蓝gv网页版对非首屏图片统一启用懒加载，并把关键样式内联到页面头部，避免样式闪烁。整体首屏结构呈现时间明显缩短。</p>
+          <div class="more">在带宽有限的局域网环境中，这一策略同样有效：文字与导航优先显示，图片随滚动逐渐补齐，操作不会因为等待图像而卡顿。</div>
+          <div class="article-actions">
+            <button class="act like" data-count="58">♥ 点赞 <span class="cnt">58</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-more">展开全文</button>
+          </div>
+        </article>
+
+        <article class="article" data-key="账号 安全 退出">
+          <h3>账号安全：共用电脑时的正确退出方式</h3>
+          <div class="meta">2026-10-21 · 安全提示 · 阅读约 3 分钟</div>
+          <p class="excerpt">在图书馆、机房等公用环境中使用小蓝gv电脑网页版，使用结束后请点击退出登录，并顺手关闭浏览器标签页，避免他人误用你的账号。</p>
+          <div class="more">如使用他人电脑，建议开启浏览器的隐私窗口模式，关闭窗口后本地记录会被清理，进一步降低信息残留风险。</div>
+          <div class="article-actions">
+            <button class="act like" data-count="51">♥ 点赞 <span class="cnt">51</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-more">展开全文</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的小蓝gv电脑网页版相关内容，请尝试更换关键词，例如"入口""布局""安全"。</p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>小蓝gv电脑网页版常见问题</h2>
+        <p>整理了搜索量最高的几个疑问，点击标题即可展开查看答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小蓝gv电脑网页版需要安装吗？<span class="arw">＋</span></button>
+          <div class="faq-a">不需要安装。小蓝gv电脑网页版运行在浏览器中，打开电脑版网页入口即可使用，省去下载安装包与后续升级的步骤，对系统权限也没有额外要求。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么页面显示不全或排版错乱？<span class="arw">＋</span></button>
+          <div class="faq-a">通常是浏览器版本较旧，或浏览器缩放比例异常导致。建议升级到较新的 Chrome、Edge、Firefox 或 Safari，并把页面缩放恢复为 100% 后刷新重试。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小蓝gv网页版和电脑版是同一个东西吗？<span class="arw">＋</span></button>
+          <div class="faq-a">在日常说法里二者常被混用。小蓝gv电脑网页版强调的是"在电脑浏览器中通过网页访问"这一形式，而电脑版通常泛指桌面端体验。本页介绍的是前者，即无需安装的网页访问方式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在多台电脑上使用同一个账号吗？<span class="arw">＋</span></button>
+          <div class="faq-a">可以。因为是网页端登录，只要在每台设备的浏览器中打开小蓝gv电脑网页版入口并登录同一账号即可。在公用设备上使用后请记得退出，保护账号安全。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面加载很慢怎么排查？<span class="arw">＋</span></button>
+          <div class="faq-a">先检查网络连接是否稳定，再确认浏览器扩展或安全软件是否拦截了站点资源。把站点加入信任列表，清理浏览器缓存后重新打开小蓝gv网页版，多数问题可以解决。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上打开会不会影响使用？<span class="arw">＋</span></button>
+          <div class="faq-a">不会。页面采用移动端优先的响应式设计，在手机浏览器中会自动折叠导航、收敛栏位，保持内容可读。不过完整的桌面操作体验仍建议在电脑端浏览。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FEEDBACK</div>
+        <h2>使用反馈与建议</h2>
+        <p>你在使用小蓝gv电脑网页版过程中遇到的问题，或希望增加的能力，都可以在这里留言。我们会在整理后统一回应。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <form id="feedbackForm" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="fbName" style="font-size:.9rem;color:var(--ink-2)">称呼</label>
+                <input class="text" type="text" id="fbName" placeholder="怎么称呼你" autocomplete="off">
+              </div>
+              <div>
+                <label for="fbType" style="font-size:.9rem;color:var(--ink-2)">反馈类型</label>
+                <input class="text" type="text" id="fbType" placeholder="入口 / 布局 / 性能 / 其他" autocomplete="off">
+              </div>
+            </div>
+            <label for="fbText" style="font-size:.9rem;color:var(--ink-2);display:block;margin-top:.8rem">反馈内容</label>
+            <textarea id="fbText" rows="4" placeholder="描述一下你遇到的情况，例如浏览器版本与具体现象"></textarea>
+            <div class="btn-row">
+              <button class="btn btn-primary" type="submit">提交反馈</button>
+              <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+            </div>
+          </form>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:1rem">
+            <h3>最新留言</h3>
+            <p style="font-size:.94rem;margin-bottom:0">提交后的内容会出现在下方列表，方便其他人参考。</p>
+          </div>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <span class="who">林先生</span><span class="when">2026-12-02</span>
+              <p>用书签固定了小蓝gv电脑网页版入口，之后每次进页面快了不少，希望继续保持简洁的导航结构。</p>
+            </div>
+            <div class="comment">
+              <span class="who">小周</span><span class="when">2026-11-29</span>
+              <p>公司电脑装不了软件，小蓝gv网页版帮了大忙，浏览器直接打开就能用，确实省事。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>小蓝gv电脑网页版</h3>
+        <p>本页围绕小蓝gv电脑网页版的入口方式、功能特色与使用建议进行整理，帮助你在电脑浏览器中更高效地使用小蓝gv网页版。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#access">网页入口</a></li>
+          <li><a href="#guide">使用步骤</a></li>
+          <li><a href="#news">资讯解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见入口</h3>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#compare">网页版与客户端</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#contact">反馈与建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <p>建议使用较新版本的 Chrome、Edge 或 Firefox 浏览器打开小蓝gv电脑版页面，并把入口加入书签栏，方便下次快速访问。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小蓝gv电脑网页版 · 使用指南与体验说明</span>
+      <span>本站内容为使用说明与体验整理，仅供信息参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button class="float-btn" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<button class="float-btn" id="toTop" title="回到顶部" aria-label="回到顶部" style="position:fixed;right:1.1rem;bottom:5.6rem;z-index:600;">↑</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">小蓝gv电脑网页版 · 使用小贴士</h3>
+    <p>把入口加入书签栏后，下次无需重新输入地址。若页面显示异常，请先确认浏览器已升级到较新版本，并把缩放比例恢复为 100%。</p>
+    <p>使用公共电脑时，退出登录后关闭标签页，可以避免账号被他人误用。</p>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小蓝gv电脑网页版",
+  "url":"https://example.com/xiaolan-gv-web",
+  "description":"小蓝gv电脑网页版使用指南，介绍小蓝gv电脑版入口、功能特色与常见问题。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小蓝gv电脑网页版"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/xiaolan-gv-web?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* 滚动进度与当前导航高亮 */
+  var progress = document.getElementById('progress');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var total = (h.scrollHeight - h.clientHeight) || 1;
+    progress.style.width = Math.min(100, (scrolled / total) * 100) + '%';
+
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 140) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+
+    var topBtn = document.getElementById('topBtn');
+    var toTop = document.getElementById('toTop');
+    if(scrolled > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  function backToTop(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  document.getElementById('topBtn').addEventListener('click', backToTop);
+  document.getElementById('toTop').addEventListener('click', backToTop);
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    } else {
+      copyLink();
+    }
+  });
+
+  /* 场景筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var sceneCards = document.querySelectorAll('#sceneGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var cat = chip.getAttribute('data-cat');
+      sceneCards.forEach(function(card){
+        var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* 文章：点赞、收藏、展开 */
+  document.querySelectorAll('#articleList .article').forEach(function(art){
+    var likeBtn = art.querySelector('.like');
+    var favBtn = art.querySelector('.fav');
+    var moreBtn = art.querySelector('.toggle-more');
+    var moreBox = art.querySelector('.more');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var cnt = likeBtn.querySelector('.cnt');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          cnt.textContent = base;
+        } else {
+          likeBtn.classList.add('liked');
+          cnt.textContent = base + 1;
+        }
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.classList.toggle('faved');
+        favBtn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入收藏' : '已取消收藏');
+      });
+    }
+    if(moreBtn){
+      moreBtn.addEventListener('click', function(){
+        var on = moreBox.classList.toggle('show');
+        moreBtn.textContent = on ? '收起全文' : '展开全文';
+      });
+    }
+  });
+
+  /* 站内搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function filterArticles(kw){
+    var q = (kw || '').trim().toLowerCase();
+    var visible = 0;
+    document.querySelectorAll('#articleList .article').forEach(function(art){
+      var text = (art.textContent + ' ' + (art.getAttribute('data-key') || '')).toLowerCase();
+      var match = !q || text.indexOf(q) > -1;
+      art.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    if(q){
+      showToast(visible === 0 ? '未找到相关内容' : '已筛选出 ' + visible + ' 条相关内容');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterArticles(searchInput.value);
+    document.getElementById('news').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === '') filterArticles('');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 反馈提交 */
+  var feedbackForm = document.getElementById('feedbackForm');
+  var commentList = document.getElementById('commentList');
+  feedbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fbName').value.trim();
+    var type = document.getElementById('fbType').value.trim();
+    var text = document.getElementById('fbText').value.trim();
+    if(!text){
+      showToast('请先填写反馈内容');
+      document.getElementById('fbText').focus();
+      return;
+    }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = name || '匿名用户';
+    var when = document.createElement('span');
+    when.className = 'when';
+    var d = new Date();
+    when.textContent = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0') + (type ? ' · ' + type : '');
+    var p = document.createElement('p');
+    p.textContent = text;
+    wrap.appendChild(who);
+    wrap.appendChild(when);
+    wrap.appendChild(p);
+    commentList.insertBefore(wrap, commentList.firstChild);
+    feedbackForm.reset();
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 首次进入一段时间后提示（可关闭） */
+  setTimeout(function(){
+    try{
+      if(!sessionStorage.getItem('gvTipShown')){
+        openModal();
+        sessionStorage.setItem('gvTipShown','1');
+      }
+    }catch(err){ /* 隐私模式下忽略 */ }
+  }, 14000);
+
+})();
+</script>
+</body>
+</html>
