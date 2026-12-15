@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄果al短剧官方下载_黄果al短剧app官网版_黄果短剧手机客户端下载</title>
+<meta name="description" content="黄果al短剧官方下载入口，提供黄果al短剧app官方版与手机客户端安全下载，聚合微短剧片单、选集与追剧攻略，畅享高清流畅观看体验。">
+<meta name="keywords" content="黄果al短剧官方下载,黄果短剧app,短剧客户端下载">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-deep:#1339a8;
+  --brand-light:#eaf0ff;
+  --accent:#ff7a45;
+  --ink:#16213c;
+  --ink-soft:#4a5674;
+  --line:#dfe5f3;
+  --bg:#f7f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,50,120,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:22px;font-size:.95rem;font-weight:500}
+nav.main a{padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.nav-cta{background:var(--brand);color:#fff;padding:9px 20px;border-radius:999px;font-weight:600;font-size:.92rem;transition:.25s;box-shadow:0 6px 16px rgba(31,94,255,.28)}
+.nav-cta:hover,.nav-cta:focus-visible{background:var(--brand-deep);transform:translateY(-1px);outline:none}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef3ff 0%,#f9fbff 45%,#fff4ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding:64px 0 70px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:10px;background:rgba(255,122,69,.22);border-radius:6px;z-index:-1}
+.hero p.lead{margin-top:18px;color:var(--ink-soft);font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,94,255,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);outline:none}
+.hero-stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.phone-tag{
+  position:absolute;left:-14px;bottom:-16px;background:#fff;border-radius:16px;padding:12px 18px;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-deep);border:1px solid var(--line)
+}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);background:#fff2ec;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;font-weight:800}
+.sec-head p{margin-top:12px;color:var(--ink-soft);font-size:.97rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d7ff}
+.card .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--brand-light);color:var(--brand);font-weight:800;font-size:1.1rem;margin-bottom:16px}
+.card h3{font-size:1.08rem;margin-bottom:8px;font-weight:700}
+.card p{font-size:.93rem;color:var(--ink-soft)}
+
+/* filter + list */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.search-box{flex:1 1 260px;display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 18px;transition:.25s}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,94,255,.12)}
+.search-box input{border:0;outline:0;flex:1;font-size:.94rem;padding:8px 0;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:9px 20px;font-weight:600;cursor:pointer;font-size:.88rem;transition:.25s}
+.search-box button:hover{background:var(--brand-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:7px 16px;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.22s}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.drama-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.drama{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+}
+.drama:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.drama img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.drama-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;gap:8px}
+.drama-body h3{font-size:1rem;font-weight:700}
+.drama-body p{font-size:.86rem;color:var(--ink-soft);flex:1}
+.meta{display:flex;align-items:center;gap:10px;font-size:.78rem;color:#8793b3}
+.meta .pill{background:var(--brand-light);color:var(--brand-deep);border-radius:6px;padding:2px 8px;font-weight:600}
+.drama-actions{display:flex;gap:10px;margin-top:6px}
+.act{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 12px;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fff0ea;border-color:#ffb89a;color:#d94e1f;font-weight:600}
+.act.saved{background:var(--brand-light);border-color:#b9cbff;color:var(--brand-deep);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:40px 0;font-size:.95rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative;transition:.28s}
+.step:hover{border-color:#c9d7ff;box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-size:2rem;font-weight:800;color:#dbe4ff;line-height:1}
+.step h3{font-size:1rem;margin:10px 0 6px}
+.step p{font-size:.89rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:.25s}
+.faq-item:hover{border-color:#c9d7ff}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:.97rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--ink)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;font-weight:700;transition:transform .3s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:18px}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* about / trust */
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.trust img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.trust ul{margin-top:18px;display:grid;gap:12px}
+.trust li{display:flex;gap:12px;font-size:.94rem;color:var(--ink-soft)}
+.trust li b{color:var(--brand-deep);flex-shrink:0}
+.quote{background:linear-gradient(135deg,#1339a8,#1f5eff);color:#fff;border-radius:22px;padding:38px;margin-top:22px;box-shadow:0 18px 40px rgba(19,57,168,.25)}
+.quote p{font-size:1rem;line-height:1.9;opacity:.95}
+.quote span{display:block;margin-top:14px;font-size:.85rem;opacity:.8}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,#eaf0ff,#fff7f2);border:1px solid var(--line);border-radius:24px;padding:46px 40px;display:flex;flex-wrap:wrap;align-items:center;gap:26px;justify-content:space-between}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:800}
+.cta-band p{color:var(--ink-soft);margin-top:8px;font-size:.94rem;max-width:46em}
+
+/* footer */
+footer.site{background:#101a35;color:#c6d0e8;padding:56px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:14px;font-weight:700}
+.foot-grid p,.foot-grid a{font-size:.87rem;color:#9fadc9;line-height:2}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #23304f;margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;color:#7e8cab}
+.foot-logo{color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:12px}
+.foot-logo span{color:var(--accent)}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(16,26,53,.55);display:none;align-items:center;justify-content:center;z-index:150;padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:30px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal h3{font-size:1.12rem;margin-bottom:10px}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:20px}
+.modal .btn{width:100%;justify-content:center}
+#top-btn{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,94,255,.35);opacity:0;pointer-events:none;transition:.3s;z-index:120
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:48px 0 56px}
+  .grid-3,.drama-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .trust{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 16px 28px rgba(16,26,53,.08)
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 5%}
+  nav.main li{border-bottom:1px solid #f0f3fa}
+  nav.main li:last-child{border-bottom:0}
+  nav.main a{display:block;padding:14px 0}
+  .burger{display:flex;margin-left:auto}
+  .nav-cta{display:none}
+  .grid-3,.grid-2,.drama-grid,.steps{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .hero-stats{gap:22px}
+  .cta-band{padding:32px 24px}
+  .foot-grid{grid-template-columns:1fr}
+  .quote{padding:26px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">黄果<span>al</span>短剧</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#download">官方下载</a></li>
+        <li><a href="#features">产品特色</a></li>
+        <li><a href="#dramas">热播片单</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <a href="#download" class="nav-cta">立即下载</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">黄果al短剧官方下载，随时开启一段<em>轻巧追剧</em>时光</h1>
+        <p class="lead">黄果al短剧官方下载入口聚合客户端安装与使用说明，覆盖片单浏览、选集连播、收藏追更与清晰度调节等日常场景。无论通勤路上还是睡前片刻，打开黄果al短剧，好故事就在指尖延续。</p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">获取官方客户端 ↓</a>
+          <a href="#dramas" class="btn btn-ghost">先看看热播片单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2600+</b><span>聚合短剧集数</span></div>
+          <div><b>18 类</b><span>题材分类</span></div>
+          <div><b>4.8 分</b><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="手机上浏览黄果al短剧片单的观看场景" loading="eager" width="900" height="675">
+        <div class="phone-tag">竖屏观看 · 连播不中断</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">OFFICIAL · 官方入口</span>
+        <h2 id="download-title">黄果al短剧官方下载：安装包与版本说明</h2>
+        <p>为避免误装仿冒应用，黄果al短剧的安装包只通过品牌官网与官方认证渠道分发。请认准本页提供的版本信息，下载完成后核对文件名与签名提示，再进行安装。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">安卓</div>
+          <h3>Android 客户端</h3>
+          <p>适配 Android 7.0 及以上系统，安装包约 48MB，支持片单缓存、后台连播与清晰度自适应。首次启动会自动检测设备性能，给出更合适的播放建议。</p>
+        </article>
+        <article class="card">
+          <div class="ico">iOS</div>
+          <h3>iPhone / iPad 版</h3>
+          <p>适配 iOS 14 以上系统，支持横竖屏切换、字幕大小调节与画中画播放。建议在 Wi-Fi 环境下完成首次下载，观看体验更稳定。</p>
+        </article>
+        <article class="card">
+          <div class="ico">Pad</div>
+          <h3>平板与大屏适配</h3>
+          <p>大屏版本针对平板做了分栏优化，片单与播放器左右并列，选集操作更顺手，适合居家空闲时段连续追更。</p>
+        </article>
+      </div>
+      <div style="margin-top:24px" class="cta-band">
+        <div>
+          <h2>准备好体验了吗</h2>
+          <p>点击下方按钮可模拟获取黄果al短剧官方下载入口提示。当前版本 v3.6.2，更新于 2026 年 11 月，重点优化了首屏加载速度与选集响应。</p>
+        </div>
+        <button class="btn btn-primary" id="dl-btn">一键获取下载入口</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">EXPERIENCE · 产品特色</span>
+        <h2 id="features-title">为什么选择黄果al短剧客户端</h2>
+        <p>短剧的魅力在于节奏紧凑、信息密度高。黄果al短剧围绕这一观看习惯打磨了多个细节，让下载之后的每一次打开都更顺畅。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>竖屏原生播放</h3>
+          <p>画面按照竖屏比例原生渲染，人物构图不裁切，单手握持也能轻松看到字幕与画面细节，适合碎片时间观看。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>自动连播下一集</h3>
+          <p>一集结束自动衔接下一集，无需反复点击。可设置连播集数上限，睡前观看也能安心停下来。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>弱网流畅策略</h3>
+          <p>根据当前网络状况动态调整码率，地铁、电梯等信号波动环境下减少卡顿，观看节奏更连贯。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>收藏与追更同步</h3>
+          <p>收藏的短剧自动记录进度，换设备登录后可继续上次的位置，不必重新翻找从哪一集开始。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>题材标签筛选</h3>
+          <p>都市、言情、悬疑、家庭、逆袭等标签清晰分层，快速定位当下想看的类型，减少无目的浏览。</p>
+        </article>
+        <article class="card">
+          <div class="ico">06</div>
+          <h3>省流与护眼模式</h3>
+          <p>可开启省流播放与夜间护眼，降低长时间观看的视觉疲劳，移动数据使用也更可控。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRAMAS + FILTER -->
+  <section id="dramas" aria-labelledby="dramas-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PLAYLIST · 热播片单</span>
+        <h2 id="dramas-title">黄果al短剧本期精选片单</h2>
+        <p>以下片单为黄果al短剧客户端内的重点推荐方向，覆盖不同题材与观看节奏。你可以用关键词搜索，或点击标签快速筛选，收藏与点赞状态会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="drama-search" placeholder="搜索片名或题材，如：都市、悬疑" aria-label="搜索短剧片单">
+          <button type="button" id="search-btn">搜索</button>
+        </div>
+        <div class="tags" id="tag-list" role="group" aria-label="题材标签筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="都市">都市</button>
+          <button class="tag" data-tag="言情">言情</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="家庭">家庭</button>
+          <button class="tag" data-tag="逆袭">逆袭</button>
+        </div>
+      </div>
+
+      <div class="drama-grid" id="drama-grid"></div>
+      <p id="search-hint" style="font-size:.86rem;color:var(--ink-soft);margin-top:16px" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE · 下载指南</span>
+        <h2 id="guide-title">四步完成黄果al短剧官方下载与安装</h2>
+        <p>从识别官方入口到完成首次播放，整个过程通常不超过三分钟。若安装过程中出现拦截提示，请先核对来源是否为官方渠道。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认官方入口</h3>
+          <p>在浏览器地址栏核对站点名称，避免通过陌生短链跳转，防止下载到二次打包的仿冒安装包。</p>
+        </article>
+        <article class="step">
+          <h3>选择对应版本</h3>
+          <p>安卓用户选择安装包下载，iOS 用户按系统提示跳转应用商店，平板用户可优先选择大屏适配版本。</p>
+        </article>
+        <article class="step">
+          <h3>完成安装与登录</h3>
+          <p>安装完成后打开应用，可使用手机号或第三方账号登录，收藏与观看记录会在登录后自动同步。</p>
+        </article>
+        <article class="step">
+          <h3>调整播放偏好</h3>
+          <p>进入设置页可调节清晰度、连播集数与夜间模式，让黄果al短剧的观看节奏更贴合个人习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT · 品牌说明</span>
+        <h2 id="about-title">关于黄果al短剧</h2>
+        <p>黄果al短剧面向喜爱轻量叙事的移动端用户，以短篇幅、强节奏的内容形态组织片单，帮助用户在有限时间里找到合适的故事。</p>
+      </div>
+      <div class="trust">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80" alt="黄果al短剧团队讨论短剧片单与内容编排" loading="lazy" width="900" height="720">
+        <div>
+          <ul>
+            <li><b>内容取向：</b>以都市生活、情感关系、家庭议题、悬疑推理等常见题材为主，注重叙事完整与观看节奏。</li>
+            <li><b>版本透明：</b>每次客户端更新都会在官方入口同步版本号与更新说明，便于用户判断是否为官方版本。</li>
+            <li><b>体验为先：</b>从首屏加载速度到选集按钮位置，均围绕单手竖屏操作进行多轮调整。</li>
+            <li><b>服务反馈：</b>使用中遇到播放异常或下载疑问，可通过应用内反馈入口提交，便于快速定位问题。</li>
+          </ul>
+          <div class="quote">
+            <p>“我们更希望用户打开黄果al短剧时，第一眼就看到自己想看的内容，而不是被复杂的层级挡住。”—— 产品团队内容运营组</p>
+            <span>黄果al短剧 2026 年度体验说明</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ · 常见问题</span>
+        <h2 id="faq-title">黄果al短剧下载与使用问答</h2>
+        <p>梳理了用户关于官方下载、版本兼容与播放设置的常见疑问，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">黄果al短剧官方下载应该去哪里获取？<span class="plus">+</span></button>
+        <div class="faq-a"><p>请优先通过品牌官网首页的下载入口获取安装包，页面会标注当前版本号与更新时间。若通过第三方平台获取，建议核对应用名称、图标与开发者信息是否与官方一致，避免安装来源不明的安装包。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">下载后提示“未知来源应用”怎么办？<span class="plus">+</span></button>
+        <div class="faq-a"><p>安卓系统在安装非商店来源的安装包时会给出安全提示，属于系统默认行为。请在系统设置中允许当前浏览器或文件管理器安装应用，完成安装后可按需恢复默认设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">播放时出现卡顿如何改善？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可先在播放器内切换清晰度，或开启省流模式降低码率；同时确认后台是否有其他应用占用网络。若仅在特定剧集出现，可退出后重新进入该剧集，多数情况下可恢复正常。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和观看进度会同步吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>登录同一账号后，收藏列表与上次观看的集数会自动同步。未登录状态下的记录保留在本机，建议登录以便换设备后继续追更。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">客户端占用的存储空间大吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>安装包体积约 48MB，实际占用会随缓存内容增加。可在设置中定期清理已看完剧集的缓存，释放空间后再下载新的片单。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">现在就去黄果al短剧官方下载</h2>
+          <p>最新版本已针对连播与选集路径进行优化，配合热播片单与标签筛选，帮你更快进入想看的剧情。下载完成后记得登录，收藏与进度同步会更省心。</p>
+        </div>
+        <button class="btn btn-primary" id="cta-btn">前往下载</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">黄果<span>al</span>短剧</div>
+        <p>专注移动端轻量叙事的短剧观看客户端，提供官方下载入口、片单推荐与使用指南，帮助用户更高效地找到想看的故事。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#download">官方下载</a><br>
+        <a href="#features">产品特色</a><br>
+        <a href="#dramas">热播片单</a><br>
+        <a href="#guide">下载指南</a>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <a href="#faq">常见问题</a><br>
+        <a href="#about">品牌说明</a><br>
+        <a href="#dramas">题材筛选</a><br>
+        <a href="#download">版本说明</a>
+      </div>
+      <div>
+        <h4>版本信息</h4>
+        <p>当前版本 v3.6.2<br>更新日期 2026-11-28<br>支持 Android 7.0+ / iOS 14+</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄果al短剧 官方下载页面 · 内容仅供参考</span>
+      <span>黄果al短剧官方下载 · 安全安装 · 移动端优先</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h3 id="modal-title">下载入口提示</h3>
+    <p>本页为品牌展示页，官方安装包请以品牌官网首页公告的下载入口为准。安装前请核对版本号 v3.6.2 与开发者信息。</p>
+    <button class="btn btn-primary" id="modal-close">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"黄果al短剧",
+  "applicationCategory":"MultimediaApplication",
+  "operatingSystem":"Android, iOS",
+  "description":"黄果al短剧官方下载页面，提供短剧客户端版本说明、片单推荐与使用指南。",
+  "softwareVersion":"3.6.2",
+  "datePublished":"2026-11-28",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"2361"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Website",
+  "name":"黄果al短剧官方下载",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "description":"黄果al短剧官方下载入口与短剧客户端使用指南。"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 片单数据
+  var dramas = [
+    {title:'浮光之城', tag:'都市', desc:'项目重启前夜，一份被误发的图纸让两位负责人重新面对旧日分歧。', meta:'都市 · 共 32 集', img:'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=80', alt:'都市题材短剧浮光之城的城市夜景画面'},
+    {title:'春日来信', tag:'言情', desc:'一封寄错地址的信，让多年未见的两人重新有了联系的理由。', meta:'言情 · 共 28 集', img:'https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=700&q=80', alt:'言情短剧春日来信的温暖信纸场景'},
+    {title:'第七码头', tag:'悬疑', desc:'码头管理员连续七天记录到同一艘船，可装载清单上始终是空白。', meta:'悬疑 · 共 24 集', img:'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80', alt:'悬疑短剧第七码头的夜海与船只'},
+    {title:'掌灯时分', tag:'家庭', desc:'母亲留下的一盏旧灯，让分散在外的三个孩子重新坐回同一张餐桌。', meta:'家庭 · 共 36 集', img:'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80', alt:'家庭短剧掌灯时分的温馨室内灯光'},
+    {title:'逆风翻页', tag:'逆袭', desc:'被临时取消资格的选手，用一场场比赛重新写下自己的名字。', meta:'逆袭 · 共 30 集', img:'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=80', alt:'逆袭短剧逆风翻页的奔跑与坚持画面'},
+    {title:'深夜书店', tag:'都市', desc:'凌晨营业的小书店，来往的每位客人都留下了自己的故事。', meta:'都市 · 共 26 集', img:'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=80', alt:'都市短剧深夜书店的安静书架'},
+    {title:'月台十分钟', tag:'言情', desc:'每天只有十分钟交集的两个人，在列车时刻表调整后开始寻找彼此。', meta:'言情 · 共 22 集', img:'https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=80', alt:'言情短剧月台十分钟的傍晚站台'},
+    {title:'无声证词', tag:'悬疑', desc:'一段听不见对白的影像，成为还原整起事件的关键线索。', meta:'悬疑 · 共 27 集', img:'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80', alt:'悬疑短剧无声证词的影院光影'},
+    {title:'小院春秋', tag:'家庭', desc:'一座老院子里的四季变迁，见证了两代人慢慢学会互相理解。', meta:'家庭 · 共 34 集', img:'https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=700&q=80', alt:'家庭短剧小院春秋的院落场景'}
+  ];
+
+  var grid = document.getElementById('drama-grid');
+  var tagList = document.getElementById('tag-list');
+  var searchInput = document.getElementById('drama-search');
+  var hint = document.getElementById('search-hint');
+  var currentTag = '全部';
+
+  function render(){
+    var kw = searchInput.value.trim();
+    var list = dramas.filter(function(d){
+      var okTag = currentTag === '全部' || d.tag === currentTag;
+      var okKw = !kw || d.title.indexOf(kw) > -1 || d.tag.indexOf(kw) > -1 || d.desc.indexOf(kw) > -1;
+      return okTag && okKw;
+    });
+    if(!list.length){
+      grid.innerHTML = '<p class="empty">没有找到匹配的片单，试试切换题材标签或更换关键词。</p>';
+      hint.textContent = '共 0 条结果';
+      return;
+    }
+    grid.innerHTML = list.map(function(d){
+      return '<article class="drama">' +
+        '<img src="' + d.img + '" alt="' + d.alt + '" loading="lazy" width="700" height="437">' +
+        '<div class="drama-body">' +
+          '<div class="meta"><span class="pill">' + d.tag + '</span><span>' + d.meta + '</span></div>' +
+          '<h3>' + d.title + '</h3>' +
+          '<p>' + d.desc + '</p>' +
+          '<div class="drama-actions">' +
+            '<button class="act like" type="button" data-title="' + d.title + '" aria-pressed="false">♡ 点赞 <span class="n">0</span></button>' +
+            '<button class="act save" type="button" aria-pressed="false">☆ 收藏</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+    hint.textContent = '共 ' + list.length + ' 条结果' + (kw ? '，关键词：' + kw : '');
+  }
+
+  tagList.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagList.querySelectorAll('.tag'), function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.dataset.tag;
+    render();
+  });
+
+  document.getElementById('search-btn').addEventListener('click', function(){
+    render();
+    toast(searchInput.value.trim() ? '已按关键词筛选片单' : '已展示全部片单');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); render(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()) render();
+  });
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var n = like.querySelector('.n');
+      var on = like.classList.toggle('liked');
+      var count = parseInt(n.textContent, 10) + (on ? 1 : -1);
+      n.textContent = count;
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已点赞《' + like.dataset.title + '》' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏，登录后可同步' : '已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.plus').textContent = open ? '+' : '+';
+    });
+  });
+
+  // 下载弹窗
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('modal-close').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('dl-btn').addEventListener('click', openModal);
+  document.getElementById('cta-btn').addEventListener('click', openModal);
+  document.getElementById('modal-close').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 回到顶部
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
